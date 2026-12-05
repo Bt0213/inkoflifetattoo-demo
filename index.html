@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ink Of Life Tattoo Behala Kolkata | Open 24 Hours | Clean, Gentle & Nearly Painless</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0a0a0a;color:#fff}
+a{text-decoration:none;color:inherit}
+header{padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#0a0a0a;z-index:10;border-bottom:1px solid #222}
+.logo{font-weight:900;font-size:17px;letter-spacing:1px}.logo span{color:#FFD700}
+.btn{padding:12px 20px;border-radius:30px;font-weight:800;font-size:14px;display:inline-block}
+.btn-gold{background:#FFD700;color:#000}.btn-white{background:#fff;color:#000}.btn-green{background:#25D366;color:#fff}.btn-outline{border:1px solid #444;color:#fff;background:transparent}
+.hero{padding:36px 20px;text-align:center;background:radial-gradient(circle at 50% 0%,#1e1a0a,#000 70%)}
+.hero h1{font-size:36px;line-height:1.1;text-transform:uppercase}.hero h1 span{color:transparent;-webkit-text-stroke:1.5px #FFD700}
+.hero p{color:#aaa;margin:14px auto;max-width:560px;line-height:1.6}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}.badges b{background:#161616;border:1px solid #2a2a2a;padding:7px 12px;border-radius:20px;font-size:12px}
+section{padding:28px 20px;max-width:900px;margin:auto}
+h2{font-size:24px;text-transform:uppercase;margin-bottom:6px}h2 span{color:#FFD700}.sub{color:#888;font-size:13px;margin-bottom:16px}
+.card{background:#121212;border:1px solid #262626;border-radius:16px;padding:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gallery img{width:100%;height:180px;object-fit:cover;border-radius:14px}
+label{font-size:13px;color:#aaa;display:block;margin:12px 0 6px}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #333;background:#1a1a1a;color:#fff;font-size:14px}
+.preview{margin-top:16px;background:#fff;color:#000;border-radius:14px;padding:24px;text-align:center;min-height:160px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.preview .big{font-size:42px;line-height:1}.preview .small{font-size:13px;color:#666;margin-top:8px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.tabs button{padding:9px 14px;border-radius:20px;border:1px solid #333;background:#161616;color:#fff;cursor:pointer}.tabs button.active{background:#FFD700;color:#000}
+.list{line-height:1.8;color:#bbb;font-size:14px}.list b{color:#fff}
+.artist{display:flex;gap:16px;align-items:center}.artist img{width:90px;height:90px;border-radius:50%;object-fit:cover;border:2px solid #FFD700}
+.float{position:fixed;bottom:14px;left:14px;right:14px;display:flex;gap:10px;z-index:20}.float a{flex:1;text-align:center;padding:14px;border-radius:30px;font-weight:800}
+footer{text-align:center;padding:20px;color:#666;font-size:12px;padding-bottom:90px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.hero h1{font-size:30px}.artist{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="logo">INK OF LIFE <span>TATTOO</span></div><a href="tel:9051951772" style="background:#FFD700;color:#000;padding:9px 16px;border-radius:20px;font-weight:800;font-size:13px">Call Now</a></header>
+
+<div class="hero">
+<p style="letter-spacing:3px;font-size:11px;color:#888">PARNASREE PALLI &bull; BEHALA &bull; KOLKATA &bull; OPEN 24 HOURS</p>
+<h1>Clean. Gentle.<br><span>Nearly Painless.</span></h1>
+<p>Ink Of Life Tattoo in Behala. Professional studio offering detailed tattoo designs, piercing, and permanent makeup services. Very clean and hygienic studio. Open 24 hours.</p>
+<div class="badges"><b>OPEN 24 HOURS</b><b>VERY CLEAN & HYGIENIC</b><b>GENTLE & PAINLESS</b><b>PERMANENT MAKEUP</b></div>
+<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px">
+<a class="btn btn-gold" href="tel:9051951772">Call 090519 51772</a>
+<a class="btn btn-green" href="https://wa.me/919051951772?text=Hi%20Ink%20Of%20Life%2C%20I%20want%20a%20tattoo%20in%20Behala">WhatsApp Booking</a>
+<a class="btn btn-outline" href="#calculator">Price Calculator</a>
+</div>
+</div>
+
+<!-- TATTOO GENERATOR -->
+<section id="generator">
+<h2>Tattoo <span>Generator</span></h2><p class="sub">Type your idea. See it live on a card.</p>
+<div class="card">
+<label>Your Text / Name</label>
+<input id="tText" value="Life" oninput="gen()">
+<label>Style</label>
+<select id="tStyle" onchange="gen()">
+<option value="life">Ink Of Life - Bold</option>
+<option value="cursive">Cursive - Soft</option>
+<option value="dev">Devotional - Om Style</option>
+<option value="minimal">Minimal - Small</option>
+<option value="3d">3D Style</option>
+</select>
+<label>Placement</label>
+<select id="tPlace" onchange="gen()">
+<option>Forearm</option><option>Wrist</option><option>Shoulder</option><option>Back</option><option>Chest</option><option>Neck</option>
+</select>
+<div class="preview" id="previewCard">
+<div class="big" id="pText">Life</div>
+<div class="small" id="pMeta">Ink Of Life • Forearm • Estimated Rs.999</div>
+</div>
+<button onclick="saveCard()" style="width:100%;margin-top:12px;padding:12px;border-radius:10px;background:#FFD700;color:#000;font-weight:800;border:0;cursor:pointer">Save This Design & Send on WhatsApp</button>
+</div>
+</section>
+
+<!-- ESTIMATE CALCULATOR -->
+<section id="calculator">
+<h2>Estimate <span>Calculator</span></h2><p class="sub">No hidden charges. Get instant estimate.</p>
+<div class="card">
+<label>Service</label>
+<select id="cService" onchange="calc()"><option value="1200">Custom Tattoo - Medium 3 to 5 inch</option><option value="500">Small Tattoo - Up to 2 inch</option><option value="3000">Large Tattoo - 6 to 9 inch</option><option value="6000">Full Sleeve / Back</option><option value="499">Ear Piercing</option><option value="2999">Permanent Makeup - Eyebrow</option><option value="4999">Permanent Makeup - Lips</option></select>
+<label>Colour</label>
+<select id="cColor" onchange="calc()"><option value="0">Black & Grey</option><option value="800">Colour (+ Rs.800)</option><option value="1500">Full Colour Realistic (+ Rs.1500)</option></select>
+<label>Detail Level</label>
+<select id="cDetail" onchange="calc()"><option value="0">Simple</option><option value="500">Detailed (+ Rs.500)</option><option value="1200">Hyper Detailed / 3D (+ Rs.1200)</option></select>
+<label>Body Part</label>
+<select id="cPart" onchange="calc()"><option value="0">Forearm / Arm</option><option value="200">Wrist / Neck (+ Rs.200)</option><option value="400">Ribs / Back (+ Rs.400)</option><option value="0">Ear / Face - No Extra</option></select>
+<div style="background:#fff;color:#000;border-radius:12px;padding:16px;margin-top:16px;text-align:center">
+<div style="font-size:13px">YOUR ESTIMATE</div>
+<div id="estPrice" style="font-size:32px;font-weight:900">Rs.1,200</div>
+<div id="estTime" style="font-size:13px;color:#555">Time: Approx 1 - 1.5 Hours • Open 24 Hours</div>
+</div>
+<a class="btn btn-green" style="width:100%;text-align:center;margin-top:12px" href="https://wa.me/919051951772?text=Hi%20Ink%20Of%20Life%2C%20I%20checked%20estimate%20on%20website">Book With This Estimate</a>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section><h2>Services & <span>Prices</span></h2>
+<div class="grid">
+<div class="card"><b>Custom Tattoo</b><p class="list">Detailed tattoo designs, drawn for you.</p><b>From Rs.999</b></div>
+<div class="card"><b>3D Tattoo</b><p class="list">3D effect tattoos - ask for demo.</p><b>From Rs.2,999</b></div>
+<div class="card"><b>Ear Piercing</b><p class="list">Gentle, nearly painless, hygienic.</p><b>From Rs.499</b></div>
+<div class="card"><b>Permanent Makeup - Eyebrow</b><p class="list">Microblading / Eyebrow tattoo.</p><b>From Rs.2,999</b></div>
+<div class="card"><b>Permanent Makeup - Lips</b><p class="list">Lip blush, permanent lip colour.</p><b>From Rs.4,999</b></div>
+<div class="card"><b>Small Tattoo</b><p class="list">Butterfly, Om, Heart, Star - up to 2 inch.</p><b>From Rs.499</b></div>
+</div></section>
+
+<!-- ABOUT + ARTIST -->
+<section><h2>About <span>Studio</span></h2>
+<div class="card">
+<div class="artist">
+<img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=300&q=80">
+<div><b style="font-size:19px">Ink Of Life Team</b><p class="list">Tattoo Artists • Behala, Kolkata<br>Detailed designs + Permanent Makeup<br>Open 24 Hours • Very clean studio.</p></div>
+</div>
+<p class="list" style="margin-top:14px">Ink Of Life Tattoo is Behala's professional studio in Parnasree Palli. Visitors say studio is very clean and process feels gentle and nearly painless. We do tattoo, ear piercing and permanent makeup - all in one hygienic place.</p>
+</div></section>
+
+<section><h2>Safety <span>Tips</span></h2>
+<div class="card"><p class="list"><b>1. Very clean studio</b> - Beds, tools disinfected every time.<br><b>2. Single-use needles only</b> - Opened in front of you.<br><b>3. Gentle process</b> - We work slow for less pain.<br><b>4. No alcohol 24 hrs before</b> - It thins blood and affects ink.<br><b>5. Eat before session</b> - Don't come empty stomach.</p></div></section>
+
+<section><h2>Aftercare <span>Guide</span></h2>
+<div class="card">
+<div class="tabs"><button class="active" onclick="showCare(0,this)">Day 1-3</button><button onclick="showCare(1,this)">Day 4-7</button><button onclick="showCare(2,this)">Day 8-14</button></div>
+<p class="list" id="careText"><b>Day 1-3:</b> Keep wrap for 2-3 hours. Wash with lukewarm water + mild soap. Pat dry. Apply thin layer of tattoo cream 2 times a day. Do NOT scratch. For permanent makeup, do not wet eyebrows / lips for 24 hours.</p>
+</div></section>
+
+<section><h2>Visit <span>Us</span></h2>
+<div class="card"><p class="list"><b>Ink Of Life Tattoo</b><br>Parnasree Palli, Behala, Kolkata, West Bengal 700060<br><b>Phone:</b> 090519 51772<br><b>Open:</b> 24 Hours - Call Anytime<br><b>Landmark:</b> Parnasree Palli, Behala</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><a class="btn btn-white" href="https://www.google.com/maps/search/?api=1&query=Ink+Of+Life+Tattoo+Behala+Kolkata">Google Maps</a><a class="btn btn-gold" href="tel:9051951772">Call Now</a></div>
+</div></section>
+
+<footer>INK OF LIFE TATTOO • BEHALA KOLKATA • OPEN 24 HOURS • (C) 2026</footer>
+<div class="float"><a href="tel:9051951772" style="background:#FFD700;color:#000">CALL</a><a href="https://wa.me/919051951772" style="background:#25D366;color:#fff">WhatsApp</a></div>
+
+<script>
+function gen(){
+  var t=document.getElementById('tText').value||'Life';
+  var s=document.getElementById('tStyle').value;
+  var p=document.getElementById('tPlace').value;
+  var el=document.getElementById('pText');
+  el.textContent=t;
+  if(s==='life'){el.style.fontFamily='Arial Black,Arial';el.style.fontWeight='900'}
+  if(s==='cursive'){el.style.fontFamily='cursive';el.style.fontWeight='400'}
+  if(s==='dev'){el.style.fontFamily='Georgia,serif';el.style.fontWeight='700'}
+  if(s==='minimal'){el.style.fontFamily='Arial';el.style.fontWeight='300';el.style.letterSpacing='4px'}
+  if(s==='3d'){el.style.fontFamily='Arial Black,Arial';el.style.fontWeight='900';el.style.textShadow='3px 3px 0 #ccc'}
+  var price=s==='minimal'?499:s==='3d'?2999:s==='life'?999:s==='dev'?1299:999;
+  document.getElementById('pMeta').textContent=(s+' • '+p+' • Estimated Rs.'+price);
+}
+function calc(){
+  var total=parseInt(document.getElementById('cService').value)+parseInt(document.getElementById('cColor').value)+parseInt(document.getElementById('cDetail').value)+parseInt(document.getElementById('cPart').value);
+  document.getElementById('estPrice').textContent='Rs.'+total.toLocaleString('en-IN');
+  var time=total<1000?'30 - 45 Mins • Open 24 Hours':total<3000?'1 - 1.5 Hours • Open 24 Hours':total<6000?'2 - 3 Hours • 1-2 Sittings':'4+ Hours • 2-3 Sittings';
+  document.getElementById('estTime').textContent='Time: '+time;
+}
+function showCare(i,btn){
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+  var texts=[
+    '<b>Day 1-3:</b> Keep wrap for 2-3 hours. Wash with lukewarm water + mild soap. Pat dry. Apply thin layer of tattoo cream 2 times a day. Do NOT scratch. For permanent makeup, do not wet eyebrows / lips for 24 hours.',
+    '<b>Day 4-7:</b> Skin will peel - normal. Do not pull skin. Keep moisturized. No swimming, no gym, no direct sun.',
+    '<b>Day 8-14:</b> Tattoo looks settled. Still use sunscreen after healing. Call 090519 51772 for free touch-up check.'
+  ];
+  document.getElementById('careText').innerHTML=texts[i];
+}
+function saveCard(){
+  var t=document.getElementById('tText').value||'Life';
+  var p=document.getElementById('tPlace').value;
+  var s=document.getElementById('tStyle').value;
+  window.open('https://wa.me/919051951772?text='+encodeURIComponent('Hi Ink Of Life, I made this design on your website: "'+t+'" - Style: '+s+' - Placement: '+p+'. Please confirm price.'),'_blank');
+}
+gen();calc();
+</script>
+</body>
+</html>
